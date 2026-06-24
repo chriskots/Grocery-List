@@ -1,0 +1,57 @@
+Grocery Tracker Mobile App:
+
+- React Native
+	- Framework for building mobile applications
+	- For android and IOS
+	- The framework is the same but the difference comes between the React DOM and React Native
+		- React DOM (web)
+		- React Native (apps)
+			- <View> & <Text> & <Pressable>
+	- JavaScript side
+		- Your code (components, state, logic) runs in the Hermes engine
+	- Native side
+		- The actual UI elements are real native platform components written in other languages
+	- JSI is used for React to interact with the native side
+		- C++ interface that allows the JS runtime and native code to talk directly
+		- Fabric
+			- Rendering engine
+		- Turbo Modules
+			- Native APIs functionality
+			- Deals with camera, phone storage, etc.
+	- Steps
+		1. React runs in JS runtime
+		2. React Native processes and prepares for native UI
+		3. JSI is used to cross the boundary
+		4. Fabric handles the UI
+		5. Turbo Modules handle APIs
+	- Expo Framework
+		- Similar to Next.js
+		- Development environment & Expo CLI
+		- APIs
+			- Camera access
+			- Location services
+			- Push notification
+		- Expo Router
+			- File-based navigation
+		- Expo Go
+			- Client app that allows you to view your application on your phone with a QR code
+		- EAS (Expo Application Services)
+			- Build/deploy/update to the cloud
+	- To develop for IOS you need to be on a MacOS using XCode
+
+- Take a picture of a receipt and it populates a list of items that you have in your stock
+- Remove item from the list when you throw it out or eat it
+
+- Potential:
+	- Barcode reader for when you get rid of items
+	- Barcode reader for adding items to your stock
+	- Keep track of how much you spend on groceries
+	- Display when an item may expire based on average expiration time
+
+Taggun
+	- Receipt reader
+
+Barcode reader
+
+Description:
+Utilizing a React Native framework to develop a grocery tracker mobile app which can scan items from a receipt and add it to your list of groceries at home
